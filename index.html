@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KiblatKu: kompas kiblat digital akurat dengan GPS dan sensor. Bisa offline, kalibrasi terpandu, tanpa iklan di paket premium.">
+  <meta name="theme-color" content="#0F5C4D">
+  <meta property="og:title" content="KiblatKu - Kompas Kiblat Digital">
+  <meta property="og:description" content="KiblatKu: kompas kiblat digital akurat dengan GPS dan sensor. Bisa offline, kalibrasi terpandu, tanpa iklan di paket premium.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2748%27 fill=%27%230F5C4D%27/%3E%3Cpolygon points=%2750,14 61,52 39,52%27 fill=%27%23E2B94E%27/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>KiblatKu - Kompas Kiblat Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="#" class="logo">KiblatKu</a>
+      <nav class="menu" id="menu">
+        <a href="index.html" class="aktif">Beranda</a>
+        <a href="#fitur">Fitur</a>
+        <a href="harga.html">Harga</a>
+        <a href="b2b.html">Untuk Masjid &amp; Hotel</a>
+      </nav>
+      <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <a href="app.html" class="tombol tombol-hijau">Buka Aplikasi</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-teks">
+          <span class="label">Kompas Kiblat Digital</span>
+          <h1>Arah kiblat akurat, di mana pun Anda berada</h1>
+          <p>GPS + sensor, bisa offline, dan tanpa iklan di paket premium.</p>
+          <div class="hero-tombol">
+            <a href="app.html" class="tombol tombol-emas">Buka Aplikasi</a>
+            <a href="#fitur" class="tombol tombol-garis">Lihat Fitur</a>
+            <button id="btn-pasang" class="tombol tombol-garis" type="button" hidden>Pasang Aplikasi</button>
+          </div>
+        </div>
+
+        <div class="hero-kompas">
+          <div class="kartu-hp">
+            <div class="kartu-judul">Arah Kiblat</div>
+            <svg width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Ilustrasi kompas kiblat menunjuk 295 derajat">
+              <circle cx="110" cy="110" r="104" fill="#fff" stroke="#0F5C4D" stroke-width="3"/>
+              <circle cx="110" cy="110" r="84" fill="none" stroke="#E3DDCB" stroke-width="2"/>
+              <g id="mata-angin"><text x="110" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#0F5C4D" font-family="Inter">U</text></g>
+              <g id="jarum" transform="rotate(295 110 110)">
+                <polygon points="110,34 122,110 98,110" fill="#C9962B"/>
+                <polygon points="110,186 122,110 98,110" fill="#B8C4BF"/>
+              </g>
+              <circle cx="110" cy="110" r="8" fill="#0F5C4D"/>
+            </svg>
+            <div class="derajat" id="derajat">295°</div>
+            <div class="kartu-ket">menuju Ka'bah · akurasi tinggi</div>
+            <button id="btn-lokasi" class="tombol tombol-hijau kecil" type="button">Cari dari Lokasi Saya</button>
+            <p id="status" class="status" aria-live="polite">Contoh tampilan untuk Jakarta. Tekan tombol untuk lokasi Anda.</p>
+            <a href="kalibrasi.html" class="tautan-kalibrasi">Kalibrasi sensor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fitur" class="bagian">
+      <div class="container">
+        <h2>Kenapa KiblatKu?</h2>
+        <p class="sub">Dibuat untuk Anda yang sering berpindah tempat.</p>
+        <div class="grid-fitur">
+          <div class="kartu"><h3>Akurat</h3><p>GPS, sensor kompas, dan koreksi deklinasi magnetik.</p></div>
+          <div class="kartu"><h3>Offline total</h3><p>Tetap berfungsi tanpa sinyal saat bepergian.</p></div>
+          <div class="kartu"><h3>Kalibrasi terpandu</h3><p>Panduan langkah demi langkah agar sensor tepat.</p></div>
+          <div class="kartu"><h3>Privasi terjaga</h3><p>Lokasi diproses di perangkat, tidak dijual.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="harga" class="bagian">
+      <div class="container">
+        <h2>Pilih paket Anda</h2>
+        <p class="sub">Harga ilustrasi, dapat disesuaikan.</p>
+        <div class="grid-harga">
+          <div class="kartu paket">
+            <div class="nama">Gratis</div>
+            <div class="harga">Rp0</div>
+            <ul><li>Kompas kiblat dasar</li><li>Jadwal salat</li><li>Iklan ringan</li></ul>
+          </div>
+          <div class="kartu paket">
+            <div class="nama">Premium Bulanan</div>
+            <div class="harga">Rp25.000</div>
+            <ul><li>Tanpa iklan</li><li>Offline &amp; AR kamera</li><li>Kalibrasi terpandu</li></ul>
+          </div>
+          <div class="kartu paket utama">
+            <div class="nama">Premium Tahunan · Terpopuler</div>
+            <div class="harga">Rp179.000</div>
+            <ul><li>Semua fitur premium</li><li>Hemat ±40%</li><li>Widget &amp; tema</li></ul>
+            <a href="#" class="tombol tombol-emas">Coba 7 Hari Gratis</a>
+          </div>
+        </div>
+        <p id="b2b" class="b2b">Masjid, hotel, atau travel umrah? Widget &amp; API kiblat mulai Rp299.000/tahun.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-isi">
+      <div><strong>KiblatKu</strong> · arah yang tepat, di mana pun Anda salat.</div>
+      <div><a href="kalibrasi.html">Kalibrasi</a> · <a href="privasi.html">Kebijakan Privasi</a> · kiblatku.id</div>
+    </div>
+  </footer>
+
+  <script src="js/deklinasi.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>

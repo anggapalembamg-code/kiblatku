@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kalibrasi sensor kompas KiblatKu langkah demi langkah: gerakan angka 8, tahan datar, dan cek kestabilan arah.">
+  <meta name="theme-color" content="#0F5C4D">
+  <meta property="og:title" content="Kalibrasi Terpandu - KiblatKu">
+  <meta property="og:description" content="Kalibrasi sensor kompas KiblatKu langkah demi langkah.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2748%27 fill=%27%230F5C4D%27/%3E%3Cpolygon points=%2750,14 61,52 39,52%27 fill=%27%23E2B94E%27/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Kalibrasi Terpandu - KiblatKu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="index.html" class="logo">KiblatKu</a>
+      <nav class="menu" id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#fitur">Fitur</a>
+        <a href="harga.html">Harga</a>
+        <a href="b2b.html">Untuk Masjid &amp; Hotel</a>
+      </nav>
+      <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <a href="app.html" class="tombol tombol-hijau">Buka Aplikasi</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="judul-halaman">
+      <div class="container">
+        <h1>Kalibrasi Terpandu</h1>
+        <p>Sensor kompas ponsel mudah terganggu logam dan perangkat lain. Ikuti tiga langkah ini agar arah lebih stabil.</p>
+      </div>
+    </section>
+
+    <section class="bagian">
+      <div class="container sempit">
+        <div class="panel-kal">
+          <svg class="gambar-8" width="220" height="140" viewBox="0 0 200 130" role="img" aria-label="Ilustrasi gerakan membentuk angka delapan">
+            <path d="M100 65 C100 20 40 20 40 65 C40 110 100 110 100 65 C100 20 160 20 160 65 C160 110 100 110 100 65 Z" fill="none" stroke="#0F5C4D" stroke-width="4" stroke-dasharray="8 6"/>
+            <circle r="9" fill="#C9962B"><animateMotion id="gerak-titik" dur="4s" repeatCount="indefinite" path="M100 65 C100 20 40 20 40 65 C40 110 100 110 100 65 C100 20 160 20 160 65 C160 110 100 110 100 65 Z"/></circle>
+          </svg>
+
+          <ol class="langkah">
+            <li id="l1"><span class="dot">1</span>Jauhkan ponsel dari logam, magnet, dan casing magnetik</li>
+            <li id="l2"><span class="dot">2</span>Gerakkan ponsel membentuk angka 8 sekitar tiga kali</li>
+            <li id="l3"><span class="dot">3</span>Tahan datar sampai arah kompas stabil</li>
+          </ol>
+
+          <progress id="bar" max="100" value="0" aria-label="Kemajuan kalibrasi"></progress>
+          <p id="pesan" class="pesan-kal" aria-live="polite">Tekan tombol untuk memulai. Buka dari ponsel dan izinkan sensor.</p>
+          <p id="hasil" class="hasil-kal" aria-live="polite" hidden></p>
+          <button id="btn-mulai" class="tombol tombol-hijau" type="button">Mulai Kalibrasi</button>
+        </div>
+        <p class="catatan-kal">Catatan: halaman web tidak bisa memerintahkan sistem ponsel untuk mengkalibrasi sensornya. Gerakan angka 8 membantu sistem memperbaiki kompas, dan halaman ini mengukur seberapa stabil arah yang terbaca setelahnya. Jauhkan dari logam saat memakai kompas, dan ulangi jika hasilnya Kurang.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-isi">
+      <div><strong>KiblatKu</strong> · arah yang tepat, di mana pun Anda salat.</div>
+      <div><a href="kalibrasi.html">Kalibrasi</a> · <a href="privasi.html">Kebijakan Privasi</a> · kiblatku.id</div>
+    </div>
+  </footer>
+  <script src="js/kalibrasi-logika.js"></script>
+  <script src="js/kalibrasi.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>

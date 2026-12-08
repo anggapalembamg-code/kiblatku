@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Widget dan API arah kiblat untuk masjid, hotel, dan travel umrah. Mulai Rp299.000 per tahun.">
+  <meta name="theme-color" content="#0F5C4D">
+  <meta property="og:title" content="Untuk Masjid & Hotel - KiblatKu">
+  <meta property="og:description" content="Widget dan API arah kiblat untuk masjid, hotel, dan travel umrah. Mulai Rp299.000 per tahun.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2748%27 fill=%27%230F5C4D%27/%3E%3Cpolygon points=%2750,14 61,52 39,52%27 fill=%27%23E2B94E%27/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Untuk Masjid & Hotel - KiblatKu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="index.html" class="logo">KiblatKu</a>
+      <nav class="menu" id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="index.html#fitur">Fitur</a>
+        <a href="harga.html">Harga</a>
+        <a href="b2b.html" class="aktif">Untuk Masjid &amp; Hotel</a>
+      </nav>
+      <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+      <a href="app.html" class="tombol tombol-hijau">Buka Aplikasi</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="judul-halaman">
+      <div class="container">
+        <h1>KiblatKu untuk masjid, hotel, dan travel umrah</h1>
+        <p>Pasang widget dan API kiblat di situs Anda. Tamu dan jamaah tahu arah kiblat tanpa bertanya.</p>
+      </div>
+    </section>
+
+    <section class="bagian">
+      <div class="container">
+        <div class="grid-fitur">
+          <div class="kartu"><h3>Masjid &amp; musala</h3><p>Tampilkan arah kiblat dan jadwal salat di situs atau layar informasi.</p></div>
+          <div class="kartu"><h3>Hotel</h3><p>Tamu menemukan kiblat dari kamar tanpa menelepon resepsionis.</p></div>
+          <div class="kartu"><h3>Travel umrah &amp; haji</h3><p>Dampingi jamaah selama perjalanan, bahkan saat sinyal terbatas.</p></div>
+        </div>
+        <p class="harga-b2b">Mulai <strong>Rp299.000</strong> per tahun</p>
+      </div>
+    </section>
+
+    <section id="kontak" class="bagian terang">
+      <div class="container sempit">
+        <h2>Tertarik? Tinggalkan kontak</h2>
+        <form id="form-b2b" class="form" novalidate>
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" required>
+          <label for="instansi">Nama masjid / hotel / travel</label>
+          <input id="instansi" name="instansi" type="text" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="jenis">Jenis instansi</label>
+          <select id="jenis" name="jenis">
+            <option>Masjid / musala</option><option>Hotel</option><option>Travel umrah / haji</option><option>Lainnya</option>
+          </select>
+          <label for="pesan">Kebutuhan Anda (opsional)</label>
+          <textarea id="pesan" name="pesan" rows="4"></textarea>
+          <button class="tombol tombol-hijau" type="submit">Kirim</button>
+          <p id="hasil-form" class="hasil-form" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-isi">
+      <div><strong>KiblatKu</strong> · arah yang tepat, di mana pun Anda salat.</div>
+      <div><a href="kalibrasi.html">Kalibrasi</a> · <a href="privasi.html">Kebijakan Privasi</a> · kiblatku.id</div>
+    </div>
+  </footer>
+  <script src="js/form.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/pwa.js"></script>
+</body>
+</html>
