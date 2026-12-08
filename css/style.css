@@ -1,0 +1,258 @@
+:root {
+  --hijau: #0F5C4D;
+  --hijau-muda: #1B7A67;
+  --emas: #E2B94E;
+  --krem: #F7F4EC;
+  --teks: #14201C;
+  --teks-pudar: #4A5A54;
+  --garis: #E3DDCB;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: var(--krem);
+  color: var(--teks);
+}
+
+h1, h2, .logo {
+  font-family: "Space Grotesk", Inter, sans-serif;
+  margin: 0;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid var(--garis);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.navbar-isi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+.logo { font-size: 22px; font-weight: 700; color: var(--hijau); }
+.menu { display: flex; gap: 32px; font-weight: 500; }
+.menu a:hover { color: var(--hijau); }
+
+/* ---------- Tombol ---------- */
+.tombol {
+  display: inline-block;
+  min-height: 44px;
+  line-height: 44px;
+  padding: 0 24px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.tombol-hijau { background: var(--hijau); color: #fff; }
+.tombol-emas  { background: var(--emas); color: var(--teks); }
+.tombol-garis { border: 1.5px solid #9CC4B8; color: #fff; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--hijau);
+  color: #fff;
+  padding: 88px 0;
+}
+.label {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--hijau-muda);
+  color: #F2D98D;
+  font-size: 13px;
+  font-weight: 600;
+}
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin: 20px 0;
+  max-width: 640px;
+}
+.hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #DCE8E2;
+  max-width: 520px;
+}
+.hero-tombol { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+
+/* ---------- Bagian umum ---------- */
+.bagian { padding: 72px 0; text-align: center; }
+.bagian h2 { font-size: 34px; }
+.sub { color: var(--teks-pudar); font-size: 17px; margin-top: 12px; }
+
+/* ---------- Footer ---------- */
+.footer { background: var(--teks); color: #B8C4BF; padding: 32px 0; font-size: 14px; }
+.footer-isi { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.footer strong { color: #fff; }
+
+/* ---------- Hero 2 kolom + kartu kompas ---------- */
+.hero-grid { display: flex; align-items: center; gap: 48px; }
+.hero-teks { flex: 1; }
+.hero-kompas { flex: 1; display: flex; justify-content: center; }
+.kartu-hp {
+  width: 300px;
+  background: var(--krem);
+  color: var(--teks);
+  border-radius: 36px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .3);
+}
+.kartu-judul { font-size: 13px; font-weight: 600; color: var(--teks-pudar); margin-bottom: 12px; }
+.derajat { font-family: "Space Grotesk", sans-serif; font-size: 40px; font-weight: 700; color: var(--hijau); }
+.kartu-ket { font-size: 13px; color: var(--teks-pudar); margin: 2px 0 16px; }
+.tombol.kecil { font-size: 14px; }
+button.tombol { border: 0; cursor: pointer; font-family: inherit; }
+button.tombol:hover { background: var(--hijau-muda); }
+.status { font-size: 12px; color: var(--teks-pudar); margin: 12px 0 0; min-height: 32px; line-height: 1.4; }
+
+/* ---------- Kartu fitur & harga ---------- */
+.kartu {
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: left;
+}
+.kartu h3 { font-family: "Space Grotesk", sans-serif; font-size: 20px; color: var(--hijau); margin: 0 0 10px; }
+.kartu p { color: var(--teks-pudar); line-height: 1.6; margin: 0; }
+.grid-fitur, .grid-harga {
+  display: grid;
+  gap: 20px;
+  margin-top: 40px;
+}
+.grid-fitur { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-harga { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.paket .nama { font-weight: 600; color: var(--teks-pudar); }
+.paket .harga { font-family: "Space Grotesk", sans-serif; font-size: 36px; font-weight: 700; margin: 8px 0 16px; }
+.paket ul { list-style: none; padding: 0; margin: 0 0 16px; line-height: 2; color: #2E3D37; }
+.paket.utama { background: var(--hijau); border-color: var(--hijau); }
+.paket.utama .nama { color: #F2D98D; }
+.paket.utama .harga { color: #fff; }
+.paket.utama ul { color: #DCE8E2; }
+.b2b { margin-top: 28px; color: var(--teks-pudar); }
+
+/* ---------- HP ---------- */
+@media (max-width: 760px) {
+  .hero-grid { flex-direction: column; }
+  .menu { display: none; }
+  .hero { padding: 56px 0; }
+  .hero h1 { font-size: 36px; }
+}
+
+/* Perbaikan: teks status di kartu krem harus gelap */
+.hero .kartu-hp .status {
+  font-size: 12px;
+  color: var(--teks-pudar);
+  margin: 12px 0 0;
+  line-height: 1.4;
+  max-width: none;
+}
+
+/* ---------- Sesi 5: halaman tambahan ---------- */
+.menu a.aktif { color: var(--hijau); border-bottom: 2px solid var(--emas); padding-bottom: 4px; }
+.footer a { text-decoration: underline; }
+.judul-halaman { background: var(--hijau); color: #fff; padding: 64px 0; }
+.judul-halaman h1 { font-size: 40px; line-height: 1.15; max-width: 720px; }
+.judul-halaman p { color: #DCE8E2; font-size: 18px; line-height: 1.6; max-width: 600px; margin: 16px 0 0; }
+.bagian.terang { background: #fff; }
+.sempit { max-width: 720px; text-align: left; }
+.tabel-wrap { overflow-x: auto; }
+.tabel { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--garis); border-radius: 16px; overflow: hidden; }
+.tabel th, .tabel td { padding: 14px 16px; border-bottom: 1px solid var(--garis); text-align: center; }
+.tabel th:first-child { text-align: left; }
+.tabel thead th { background: var(--krem); font-family: "Space Grotesk", sans-serif; }
+.tabel thead th span { color: var(--hijau); font-size: 20px; }
+.tabel .sorot { background: var(--hijau); color: #fff; }
+.tabel .sorot span { color: #F2D98D; }
+.tabel .ya { color: var(--hijau); font-weight: 600; }
+.tabel .tidak { color: var(--teks-pudar); }
+.sempit h2 { text-align: left; margin-bottom: 20px; }
+details { border-bottom: 1px solid var(--garis); padding: 16px 0; }
+summary { font-weight: 600; cursor: pointer; }
+details p { color: var(--teks-pudar); line-height: 1.6; margin: 10px 0 0; }
+.harga-b2b { text-align: center; font-size: 22px; margin-top: 36px; }
+.form { display: flex; flex-direction: column; gap: 8px; }
+.form label { font-weight: 600; margin-top: 8px; }
+.form input, .form select, .form textarea {
+  font: inherit; padding: 12px 14px; border: 1px solid #C9C2AB; border-radius: 10px; background: #fff;
+}
+.form input:focus, .form select:focus, .form textarea:focus { outline: 2px solid var(--hijau); }
+.form button { align-self: flex-start; margin-top: 16px; border: 0; cursor: pointer; font-family: inherit; }
+.hasil-form { min-height: 24px; margin: 8px 0 0; }
+.hasil-form.benar { color: var(--hijau); font-weight: 600; }
+.hasil-form.salah { color: #A13B2A; font-weight: 600; }
+.teks-panjang h2 { font-size: 22px; margin: 28px 0 8px; }
+.teks-panjang p { color: var(--teks-pudar); line-height: 1.7; margin: 0; }
+@media (max-width: 760px) { .judul-halaman h1 { font-size: 30px; } }
+
+/* ---------- Sesi 6: menu hamburger ---------- */
+.burger {
+  display: none;
+  width: 44px; height: 44px;
+  border: 1px solid var(--garis);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--hijau);
+  font-size: 22px;
+  cursor: pointer;
+}
+@media (max-width: 760px) {
+  .burger { display: block; }
+  .navbar .tombol-hijau { display: none; }
+  .menu.buka {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    position: absolute;
+    top: 72px; left: 0; right: 0;
+    background: #fff;
+    padding: 12px 24px 20px;
+    border-bottom: 1px solid var(--garis);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, .08);
+  }
+  .menu.buka a { padding: 12px 0; font-size: 17px; }
+}
+
+/* ---------- Sesi 7: tombol pasang aplikasi ---------- */
+button.tombol-garis { background: transparent; cursor: pointer; font-family: inherit; font-size: 15px; }
+[hidden] { display: none !important; }
+
+/* ---------- Sesi 8: kalibrasi terpandu ---------- */
+.tautan-kalibrasi { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--hijau); text-decoration: underline; min-height: 24px; }
+.panel-kal { background: #fff; border: 1px solid var(--garis); border-radius: 20px; padding: 28px; text-align: center; }
+.gambar-8 { max-width: 100%; height: auto; }
+.langkah { list-style: none; padding: 0; margin: 16px 0; text-align: left; }
+.langkah li { display: flex; gap: 12px; align-items: center; padding: 12px 14px; background: var(--krem); border: 1px solid var(--garis); border-radius: 14px; margin-top: 10px; color: #2E3D37; }
+.langkah li[aria-current="step"] { border-color: var(--hijau); background: #E6F0EC; font-weight: 600; }
+.langkah li.selesai .dot { background: var(--hijau-muda); }
+.dot { width: 26px; height: 26px; border-radius: 50%; background: var(--teks-pudar); color: #fff; font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center; flex: none; }
+.langkah li[aria-current="step"] .dot { background: var(--hijau); }
+progress { width: 100%; height: 10px; border: 0; border-radius: 99px; overflow: hidden; background: var(--garis); accent-color: var(--hijau); }
+progress::-webkit-progress-bar { background: var(--garis); }
+progress::-webkit-progress-value { background: var(--hijau); }
+progress::-moz-progress-bar { background: var(--hijau); }
+.pesan-kal { min-height: 48px; margin: 14px 0 0; color: #2E3D37; line-height: 1.5; }
+.hasil-kal { margin: 12px 0; padding: 12px 14px; border-radius: 12px; font-weight: 600; text-align: left; }
+.hasil-kal.baik { background: #E3F2EA; color: #0B4A3D; }
+.hasil-kal.cukup { background: #FFF3D6; color: #6B4B00; }
+.hasil-kal.kurang { background: #FBE4E0; color: #8A2B1E; }
+.panel-kal .tombol { border: 0; cursor: pointer; font-family: inherit; margin-top: 8px; }
+.panel-kal .tombol:disabled { opacity: .6; cursor: default; }
+.catatan-kal { color: var(--teks-pudar); font-size: 14px; line-height: 1.6; margin-top: 20px; }
