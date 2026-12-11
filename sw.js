@@ -1,6 +1,6 @@
 // Service worker KiblatKu: membuat web bisa dibuka tanpa internet setelah kunjungan pertama.
 // Naikkan angka versi saat Anda mengubah daftar file di bawah.
-const CACHE = "kiblatku-v5";
+const CACHE = "kiblatku-v6";
 
 const FILE_INTI = [
   "./",
